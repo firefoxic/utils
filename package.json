@@ -40,12 +40,12 @@
 	"devEngines": {
 		"runtime": {
 			"name": "node",
-			"version": ">=26.13",
+			"version": "latest",
 			"onFail": "download"
 		},
 		"packageManager": {
 			"name": "pnpm",
-			"version": ">=12.22",
+			"version": ">=12.30",
 			"onFail": "download"
 		}
 	},
@@ -54,7 +54,7 @@
 		"@types/node": "^26",
 		"@vitest/coverage-v8": "^5",
 		"oxlint": "^1",
-		"tsrs": "latest",
+		"tsrs": "^7",
 		"vitest": "^5"
 	},
 	"keywords": [
